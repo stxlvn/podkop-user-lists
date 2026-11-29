@@ -1,4 +1,4 @@
-# AI-сервисы: отдельная секция на роутере (маршрут в Германию)
+# AI-сервисы: отдельная секция на роутере (маршрут через выделенный выход)
 aisandbox-pa.googleapis.com
 aistudio.google.com
 aitestkitchen.withgoogle.com
@@ -12,3 +12,6 @@ notebooklm.google.com
 robinfrontend-pa.googleapis.com
 stitch.withgoogle.com
 webchannel-alkalimakersuite-pa.clients6.google.com
+
+# Капча на claude.ai: должна выходить с того же IP, что и сайт
+hcaptcha.com
