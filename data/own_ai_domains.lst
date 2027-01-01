@@ -15,3 +15,6 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 
 # Капча на claude.ai: должна выходить с того же IP, что и сайт
 hcaptcha.com
+
+# Fish Audio (озвучка, клонирование голоса)
+fish.audio
